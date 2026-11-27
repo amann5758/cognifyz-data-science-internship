@@ -113,20 +113,8 @@ I am grateful for this learning experience, which has motivated me to continue e
 
 ---
 
-## 👨‍💻 About Me
-
-I am a BCA graduate with a strong interest in Data Science, Python, Machine Learning, and Data Analytics.
-
-I enjoy exploring datasets, solving analytical problems, and continuously learning new technologies.
-
-**My goal is to grow as a Data Science professional by building practical projects and improving my technical skills.**
-
----
-
 ## 🤝 Connect With Me
-
-- **GitHub:** Add your GitHub profile link here.
-- **LinkedIn:** Add your LinkedIn profile link here.
+- **LinkedIn:** www.linkedin.com/in/amannbhoii014
 
 ---
 
