@@ -97,22 +97,6 @@ cognifyz-data-science-internship/
 └── README.md
 ```
 
----
-
-## 🎯 Internship Experience
-
-**Organization:** Cognifyz IT Solutions Pvt. Ltd.  
-**Role:** Data Science Intern  
-**Duration:** 24 October 2026 – 24 November 2026
-
-This internship provided me with an opportunity to apply theoretical knowledge to practical data science tasks.
-
-Working on different levels of assignments helped me understand how raw data can be processed, analyzed, visualized, and used to build predictive models.
-
-I am grateful for this learning experience, which has motivated me to continue exploring Data Science, Machine Learning, and Artificial Intelligence.
-
----
-
 ## 🤝 Connect With Me
 - **LinkedIn:** www.linkedin.com/in/amannbhoii014
 
